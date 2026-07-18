@@ -1,0 +1,6 @@
+{
+  "name": "Akshay Finance Tracker",
+  "description": "An elegant personal finance and expense tracker featuring custom categories, interactive monthly budgets, detailed analytics charts, and durable local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
